@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resturant</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    style="
+      background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+      min-height: 100vh;
+    "
+  >
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body p-4">
+              <h1 class="mb-4 text-center fw-bold text-primary">
+                Welcome! Choose Your Dish
+              </h1>
+              <form onsubmit="handleOnSubmit(event)">
+                <div class="mb-3">
+                  <label for="price" class="form-label">Choose Price</label>
+                  <input
+                    type="number"
+                    class="form-control form-control-lg"
+                    id="price"
+                    placeholder="Enter Price"
+                    name="price"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="dish" class="form-label">Choose Dish</label>
+                  <input
+                    type="text"
+                    class="form-control form-control-lg"
+                    id="dish"
+                    placeholder="Enter Dish"
+                    name="dish"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="table" class="form-label">Choose Table</label>
+                  <select
+                    class="form-select form-select-lg"
+                    aria-label="Default select example"
+                    name="table"
+                    id="table"
+                  >
+                    <option value="table-1">Table 1</option>
+                    <option value="table-2">Table 2</option>
+                    <option value="table-3">Table 3</option>
+                  </select>
+                </div>
+                <div class="d-grid mt-4">
+                  <button
+                    type="submit"
+                    class="btn btn-primary btn-lg rounded-pill shadow"
+                  >
+                    Order Now
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <center>
+      <h2>
+        <hr />
+        Orders
+      </h2>
+      <hr />
+    </center>
+
+    <ul id="table-1" class="list-group">
+      <h3>Table 1:</h3>
+    </ul>
+    <hr />
+    <ul id="table-2" class="list-group">
+      <h3>Table 2:</h3>
+    </ul>
+    <hr />
+    <ul id="table-3" class="list-group">
+      <h3>Table 3:</h3>
+    </ul>
+    <hr />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
